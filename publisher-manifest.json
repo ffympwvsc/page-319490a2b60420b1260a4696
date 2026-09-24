@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "abff1469cb6e2c789d89bd0e",
+  "owner": "ffympwvsc",
+  "repo": "page-319490a2b60420b1260a4696",
+  "title": "机场(sbairport)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "319490a2b60420b1260a4696",
+      "a": "机场(sbairport)",
+      "b": "2027最新官网",
+      "entity": "机场(sbairport)",
+      "brand": "机场(sbairport)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "e3c99f8e15a80fa35c60c8121c09d464102b1d9d36fa32d8544ae744d9d680f6",
+      "content": {
+        "primary_entity": "机场(sbairport)",
+        "keyword1": "机场(sbairport)",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_DESCRIPTION": "，围绕多设备订阅、套餐流量与客户端配置来组织内容，方便按使用场景选择基础版、旗舰版或团队版，并完成订阅导入。",
+          "AI_HERO_SUBTITLE": "多设备订阅，按需选择",
+          "AI_HERO_INTRO": "机场(sbairport)提供基础版、旗舰版与团队版三档订阅，覆盖单人到团队的多设备使用需求。套餐按流量、同时在线设备数和线路类型区分，可按月或按年付费，按客户端文档完成订阅导入即可开始使用。",
+          "AI_VISUAL_TITLE": "多设备订阅套餐",
+          "AI_HIGHLIGHT_1": "基础版 100GB 支持 3 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版 300GB 支持 5 台设备",
+          "AI_HIGHLIGHT_3": "团队版 1000GB 支持 20 台设备",
+          "AI_FEATURES_TITLE": "套餐与设备选择要点",
+          "AI_FEATURES_INTRO": "从设备数量、流量规模和订阅周期三个角度对比，更容易找到合适的一档。",
+          "AI_FEATURE_TITLE_1": "按设备数量选档",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备同时在线，旗舰版为 5 台，团队版可到 20 台，按常用设备总量挑即可。",
+          "AI_FEATURE_TITLE_2": "按流量规模对比",
+          "AI_FEATURE_TEXT_2": "每月 100GB、300GB 与 1000GB 三档流量，轻度浏览选基础版，高频使用或多人共享看旗舰版与团队版。",
+          "AI_FEATURE_TITLE_3": "按年付更省周期",
+          "AI_FEATURE_TEXT_3": "基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850，长期使用选择按年付更划算。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "不同系统可选用对应的订阅客户端导入配置，具体兼容情况以各客户端文档为准。",
+          "AI_PLANS_TITLE": "三档套餐对比",
+          "AI_PLANS_INTRO": "基础版适合少量设备，旗舰版适合日常多设备与流媒体，团队版面向多人协作和高流量场景。",
+          "AI_GUIDE_TITLE": "订阅使用三步",
+          "AI_GUIDE_INTRO": "先确定套餐，再核对设备与流量需求，最后按客户端文档导入订阅。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_1": "根据同时在线设备数量和每月流量需求，在基础版、旗舰版、团队版之间选择一档，并决定按月或按年付费。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认常用设备的系统版本与客户端支持情况，对照套餐的设备数量上限，避免超出同时在线限制。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "在所选客户端中依照其文档导入订阅信息，完成后检查节点与线路显示是否正常，再按需调整。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选好套餐再配置",
+          "AI_CLOSING_TEXT": "对比三档套餐的流量与设备数量，然后按客户端文档完成订阅导入。",
+          "AI_FAQ_ANSWER_1": "基础版适合一至两台设备轻度上网，每月 100GB 流量可满足日常浏览和基础流媒体；旗舰版 300GB 流量与 5 台设备适合多终端用户，团队版面向设备多、流量大的场景。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台。设备数量指同时在线数，超量可升级套餐或减少同时连接。",
+          "AI_FAQ_ANSWER_3": "可以。基础版、旗舰版和团队版都提供年付选项，年付价格分别约为 ¥150、¥350 和 ¥850，比按月支付更划算。",
+          "AI_FAQ_ANSWER_4": "在所选客户端中导入订阅链接，保存后更新节点列表即可连接。不同客户端导入方式略有差异，可参照对应客户端文档操作。",
+          "AI_FAQ_ANSWER_5": "旗舰版含 IPLC 专线并针对游戏加速优化，团队版提供 VIP 高带宽节点；两者均比基础版的普通线路更适合对延迟敏感的场景。",
+          "AI_FAQ_QUESTION_1": "三档套餐分别适合什么情况？",
+          "AI_FAQ_QUESTION_2": "每个套餐支持多少台设备同时使用？",
+          "AI_FAQ_QUESTION_3": "可以按年付费吗？",
+          "AI_FAQ_QUESTION_4": "如何在客户端里导入订阅？",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版的线路有什么区别？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--jfcloud-hs4kt520aujtd.com",
+    "host": "xn--jfcloud-hs4kt520aujtd.com"
+  },
+  "file_hashes": {
+    "index.html": "57c69e8e379f6ca72e22e44f592a05f9b78e5e0b52e9a1a225372443927dedc4",
+    "sitemap.xml": "18bfd2bc755a9dd061b7f6053f63ea85fd67dda7c3eb6160f43f7281193fb0c8",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "bd28930444bea008c2b9a7f2e4e552b04f390c21601073cd912a74d087a07264",
+    "robots.txt": "d61db2fdaa332735f1dd054d53a319e3fb10340d96703d52f14b90dc603c1d10",
+    "5c0538d6b5234e4a28d4d14eafb580e9.txt": "543cad3bcf126df0760fbe1c6918e8d386e4eb2bb862fd9975cfcb66de691de0"
+  },
+  "revision": "9d9ad5f841c5cfccd963b09311f31ef2c4d0fa7fee9bb3816a2ad65a3f50af96"
+}
